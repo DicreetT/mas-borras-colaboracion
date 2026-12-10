@@ -45,7 +45,7 @@ export default async function ProjectDetailPage({
         <div className="relative mx-auto flex min-h-[54svh] max-w-6xl items-end px-4 py-12 text-white sm:px-6">
           <div className="max-w-3xl">
             <Link
-              href="/proyectos"
+              href="/estancias"
               className="mb-6 inline-flex items-center gap-2 text-sm font-semibold underline"
             >
               <ArrowLeft className="h-4 w-4" aria-hidden="true" />

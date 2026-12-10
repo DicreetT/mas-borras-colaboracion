@@ -9,7 +9,7 @@ import { useState } from "react";
 const links = [
   { href: "/", label: "Inicio" },
   { href: "/programa", label: "El programa" },
-  { href: "/proyectos", label: "Proyectos" },
+  { href: "/estancias", label: "Proyectos" },
   { href: "/cuenta", label: "Mi cuenta" },
   { href: "/admin", label: "Admin" },
 ];

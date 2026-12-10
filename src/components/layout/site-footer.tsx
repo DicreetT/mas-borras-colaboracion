@@ -17,7 +17,7 @@ export function SiteFooter() {
           <p className="font-semibold text-foreground">Secciones</p>
           <div className="mt-3 grid gap-2">
             <Link href="/programa">El programa</Link>
-            <Link href="/proyectos">Explorar proyectos</Link>
+            <Link href="/estancias">Explorar proyectos</Link>
             <Link href="/cuenta">Área participante</Link>
           </div>
         </div>

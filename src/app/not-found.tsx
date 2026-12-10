@@ -9,7 +9,7 @@ export default function NotFound() {
           El recurso solicitado no existe en esta demo.
         </StateBlock>
         <Link
-          href="/proyectos"
+          href="/estancias"
           className="mx-auto rounded-full border border-line bg-surface px-5 py-3 text-sm font-semibold hover:bg-mist"
         >
           Volver a proyectos

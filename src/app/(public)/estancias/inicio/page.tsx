@@ -23,7 +23,7 @@ export default async function HomePage() {
               Estancias Solidarias
             </h1>
             <div className="mt-8 flex flex-wrap gap-3">
-              <ButtonLink href="/proyectos">Explorar proyectos</ButtonLink>
+              <ButtonLink href="/estancias">Explorar proyectos</ButtonLink>
               <ButtonLink href="/programa" tone="secondary">
                 Conocer el programa
               </ButtonLink>
@@ -105,7 +105,7 @@ export default async function HomePage() {
             </h2>
           </div>
           <Link
-            href="/proyectos"
+            href="/estancias"
             className="inline-flex items-center gap-2 text-sm font-semibold text-olive-dark underline"
           >
             Ver todos

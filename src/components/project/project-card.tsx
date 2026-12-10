@@ -17,7 +17,7 @@ export function ProjectCard({ project }: { project: Project }) {
 
   return (
     <article className="overflow-hidden rounded-[8px] border border-line bg-surface soft-shadow">
-      <Link href={`/proyectos/${project.slug}`} className="group block">
+      <Link href={`/estancias/${project.slug}`} className="group block">
         <div className="relative aspect-[4/3] overflow-hidden bg-surface-soft">
           <Image
             src={project.heroImage}
@@ -35,7 +35,7 @@ export function ProjectCard({ project }: { project: Project }) {
         </div>
         <div>
           <h2 className="font-serif text-2xl font-semibold leading-tight">
-            <Link href={`/proyectos/${project.slug}`}>{project.title}</Link>
+            <Link href={`/estancias/${project.slug}`}>{project.title}</Link>
           </h2>
           <p className="mt-3 text-sm leading-6 text-muted">{project.summary}</p>
         </div>
@@ -79,7 +79,7 @@ export function ProjectCard({ project }: { project: Project }) {
           </p>
         ) : null}
         <Link
-          href={`/proyectos/${project.slug}`}
+          href={`/estancias/${project.slug}`}
           className="mt-1 inline-flex min-h-11 items-center justify-center rounded-full border border-olive px-5 text-sm font-semibold text-olive-dark transition hover:bg-mist"
         >
           Ver detalle

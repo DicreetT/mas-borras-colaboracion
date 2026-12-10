@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Programa de Colaboración · El Mas de Borràs",
-    short_name: "Mas de Borràs",
+    name: "Amigos del Mas · Demostración local",
+    short_name: "Amigos del Mas",
     description:
-      "Plataforma de colaboración para proyectos con fechas y cupos limitados.",
+      "Un espacio para conocer, compartir y colaborar en la vida del Mas de Borràs.",
     start_url: "/",
     display: "standalone",
     background_color: "#fbf7ef",

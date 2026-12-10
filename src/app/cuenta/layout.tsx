@@ -10,7 +10,7 @@ export const dynamic = "force-dynamic";
 
 const participantItems = [
   { href: "/cuenta", label: "Mi espacio", icon: "home" },
-  { href: "/proyectos", label: "Explorar proyectos", icon: "compass" },
+  { href: "/estancias", label: "Explorar proyectos", icon: "compass" },
   { href: "/cuenta/solicitudes", label: "Mis solicitudes", icon: "inbox" },
   { href: "/cuenta/estancias", label: "Mis estancias", icon: "home" },
   { href: "/cuenta/mensajes", label: "Mensajes", icon: "message" },
